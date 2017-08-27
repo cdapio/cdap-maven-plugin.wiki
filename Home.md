@@ -13,7 +13,7 @@ This Maven plugin allows one to create plugin JSON.
 | **cdapArtifacts** | **Y** | N/A | Specifies all the parent CDAP artifacts and scope this plugin is applicable for.|
 | **widgetsDirectory** | **N** | ```${project.dir}/widgets``` | Specifies alternate widgets directory.|
 | **docsDirectory** | **N** | ```${project.dir}/docs``` | Specifies alternate documentation directory.|
-| **iconsDirectory** | **N** | ```${project.dir}/icons``` | Specifies alternate icons directory.|
+| **iconsDirectory** | **N** | ```${project.dir}/icons``` | Specifies alternate icons directory. Icons are specified as PNG files with size of 50x50 pixels. Files have to named as `<Plugin-Name>-<Plugin-Type>.png`|
 
 ### Maven Goal
 
