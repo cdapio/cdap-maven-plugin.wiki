@@ -23,6 +23,10 @@ To run only the goal
 
 ```mvn cdap:create-plugin-json```
 
+OR
+
+```mvn clean package```
+
 ### Example POM
 
 ```
